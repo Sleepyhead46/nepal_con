@@ -109,3 +109,210 @@
 2025-09-22 10:04:04,293 - app - INFO - All components initialized successfully
 2025-09-22 10:04:04,293 - app - INFO - RAG System initialized successfully
 2025-09-22 10:04:04,294 - root - INFO - RAG System started successfully
+2025-09-23 17:12:05,669 - app - INFO - Initializing embedding model...
+2025-09-23 17:12:05,670 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:12:05,673 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:12:06,679 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:12:06,743 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:12:07,070 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:12:07,135 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:12:07,463 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:12:07,530 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:12:07,899 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:12:07,960 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:12:08,288 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:12:08,351 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:12:08,725 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:12:08,786 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:12:09,120 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:12:09,435 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:12:09,491 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:12:10,072 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:12:10,131 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:12:10,470 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:12:10,904 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:12:10,967 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:12:11,301 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:12:11,495 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:12:11,495 - app - INFO - Initializing vector store...
+2025-09-23 17:12:12,717 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:12:16,778 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:12:16,781 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:12:16,781 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:12:16,782 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:12:20,824 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:12:20,825 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:12:20,834 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:12:20,836 - root - INFO - Created in-memory collection 'documents' with dimension 384
+2025-09-23 17:12:20,836 - app - INFO - Initializing cache manager...
+2025-09-23 17:12:24,892 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:12:24,893 - app - INFO - Initializing LLM processor...
+2025-09-23 17:12:24,893 - app - INFO - All components initialized successfully
+2025-09-23 17:12:24,894 - app - INFO - RAG System initialized successfully
+2025-09-23 17:12:24,896 - root - INFO - RAG System started successfully
+2025-09-23 17:12:48,205 - app - INFO - Processing query: Human right...
+2025-09-23 17:12:48,206 - root - INFO - Cache MISS for query: Human right...
+2025-09-23 17:12:48,227 - root - INFO - Knowledge base query returned 0 results for: Human right...
+2025-09-23 17:12:48,230 - google.auth._default - DEBUG - Checking None for explicit credentials as part of auth process...
+2025-09-23 17:12:48,230 - google.auth._default - DEBUG - Checking Cloud SDK credentials as part of auth process...
+2025-09-23 17:12:48,230 - google.auth._default - DEBUG - Cloud SDK credentials not found on disk; not using them
+2025-09-23 17:12:48,237 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:12:51,247 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-09-23 17:12:52,286 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:12:55,296 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+2025-09-23 17:12:57,488 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:13:00,500 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+2025-09-23 17:13:00,501 - google.auth._default - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-09-23 17:13:00,501 - root - ERROR - Gemini processing error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-09-23 17:13:00,501 - root - ERROR - Query: Human right...
+2025-09-23 17:13:00,502 - root - INFO - Generated default response for query: Human right...
+2025-09-23 17:13:00,502 - root - INFO - Cached result for query: Human right...
+2025-09-23 17:13:00,503 - app - INFO - Query processed in 12.30 seconds
+2025-09-23 17:13:37,247 - app - INFO - Processing query: fundamental right in nepal?...
+2025-09-23 17:13:37,247 - root - INFO - Cache MISS for query: fundamental right in nepal?...
+2025-09-23 17:13:37,276 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal?...
+2025-09-23 17:13:37,278 - google.auth._default - DEBUG - Checking None for explicit credentials as part of auth process...
+2025-09-23 17:13:37,280 - google.auth._default - DEBUG - Checking Cloud SDK credentials as part of auth process...
+2025-09-23 17:13:37,282 - google.auth._default - DEBUG - Cloud SDK credentials not found on disk; not using them
+2025-09-23 17:13:37,284 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:13:40,292 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-09-23 17:13:41,276 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:13:44,277 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+2025-09-23 17:13:46,257 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:13:49,260 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+2025-09-23 17:13:49,260 - google.auth._default - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-09-23 17:13:49,260 - root - ERROR - Gemini processing error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-09-23 17:13:49,261 - root - ERROR - Query: fundamental right in nepal?...
+2025-09-23 17:13:49,261 - root - INFO - Generated default response for query: fundamental right in nepal?...
+2025-09-23 17:13:49,261 - root - INFO - Cached result for query: fundamental right in nepal?...
+2025-09-23 17:13:49,261 - app - INFO - Query processed in 12.01 seconds
+2025-09-23 17:14:16,551 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal Constitution?...
+2025-09-23 17:14:16,551 - root - INFO - Cache MISS for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:14:16,589 - root - INFO - Knowledge base query returned 0 results for: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:14:16,590 - google.auth._default - DEBUG - Checking None for explicit credentials as part of auth process...
+2025-09-23 17:14:16,591 - google.auth._default - DEBUG - Checking Cloud SDK credentials as part of auth process...
+2025-09-23 17:14:16,591 - google.auth._default - DEBUG - Cloud SDK credentials not found on disk; not using them
+2025-09-23 17:14:16,592 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:14:19,593 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-09-23 17:14:20,546 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:14:23,558 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+2025-09-23 17:14:25,479 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:14:28,480 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+2025-09-23 17:14:28,480 - google.auth._default - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-09-23 17:14:28,481 - root - ERROR - Gemini processing error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-09-23 17:14:28,481 - root - ERROR - Query: What are the fundamental rights guaranteed by Nepal Constitution?...
+2025-09-23 17:14:28,482 - root - INFO - Generated default response for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:14:28,482 - root - INFO - Cached result for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:14:28,483 - app - INFO - Query processed in 11.93 seconds
+2025-09-23 17:15:34,762 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal Constitution?...
+2025-09-23 17:15:34,763 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:15:34,763 - app - INFO - Returning cached result
+2025-09-23 17:15:35,903 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal Constitution?...
+2025-09-23 17:15:35,903 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 17:15:35,903 - app - INFO - Returning cached result
+2025-09-23 17:15:52,661 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:15:52,662 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 17:15:52,703 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 17:15:52,704 - google.auth._default - DEBUG - Checking None for explicit credentials as part of auth process...
+2025-09-23 17:15:52,707 - google.auth._default - DEBUG - Checking Cloud SDK credentials as part of auth process...
+2025-09-23 17:15:52,707 - google.auth._default - DEBUG - Cloud SDK credentials not found on disk; not using them
+2025-09-23 17:15:52,708 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:15:55,719 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-09-23 17:15:56,778 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:15:59,792 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+2025-09-23 17:16:01,836 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:16:04,851 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+2025-09-23 17:16:04,852 - google.auth._default - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-09-23 17:16:04,852 - root - ERROR - Gemini processing error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-09-23 17:16:04,853 - root - ERROR - Query: What are the federal provinces in Nepal?...
+2025-09-23 17:16:04,853 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 17:16:04,854 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 17:16:04,855 - app - INFO - Query processed in 12.19 seconds
+2025-09-23 17:17:24,858 - app - INFO - Initializing embedding model...
+2025-09-23 17:17:24,862 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:17:24,866 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:17:26,235 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:17:26,294 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:17:26,614 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:17:26,669 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:17:27,027 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:17:27,086 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:17:27,414 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:17:27,473 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:17:27,801 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:17:27,859 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:17:28,198 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:17:28,259 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:17:28,629 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:17:28,999 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:17:29,058 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:17:29,640 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:17:29,699 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:17:30,042 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:17:30,478 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:17:30,537 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:17:30,873 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:17:30,962 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:17:30,962 - app - INFO - Initializing vector store...
+2025-09-23 17:24:26,498 - app - INFO - Initializing embedding model...
+2025-09-23 17:24:26,500 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:24:26,504 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:24:27,482 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:24:27,535 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:24:27,894 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:24:27,950 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:24:28,277 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:24:28,331 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:24:28,642 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:24:28,700 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:24:29,018 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:24:29,072 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:24:29,391 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:24:29,446 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:24:29,801 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:24:30,121 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:24:30,175 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:24:30,592 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:24:30,644 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:24:31,007 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:24:31,374 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:24:31,428 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:24:31,789 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:24:31,832 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:24:31,833 - app - INFO - Initializing vector store...
+2025-09-23 17:24:33,027 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:24:37,096 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:24:37,098 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:24:37,099 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:24:37,099 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:24:41,198 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:24:41,198 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:24:41,208 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:24:41,211 - root - INFO - Created in-memory collection 'documents' with dimension 384
+2025-09-23 17:24:41,211 - app - INFO - Initializing cache manager...
+2025-09-23 17:24:45,293 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:24:45,293 - app - INFO - Initializing LLM processor...
+2025-09-23 17:24:45,293 - app - INFO - All components initialized successfully
+2025-09-23 17:24:45,293 - app - INFO - RAG System initialized successfully
+2025-09-23 17:24:45,294 - root - INFO - RAG System started successfully
+2025-09-23 17:24:58,197 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:24:58,199 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 17:24:58,235 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 17:24:58,238 - google.auth._default - DEBUG - Checking None for explicit credentials as part of auth process...
+2025-09-23 17:24:58,238 - google.auth._default - DEBUG - Checking Cloud SDK credentials as part of auth process...
+2025-09-23 17:24:58,239 - google.auth._default - DEBUG - Cloud SDK credentials not found on disk; not using them
+2025-09-23 17:24:58,247 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:25:01,255 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-09-23 17:25:02,166 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:25:05,179 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: timed out
+2025-09-23 17:25:07,223 - google.auth.transport._http_client - DEBUG - Making request: GET http://169.254.169.254
+2025-09-23 17:25:10,237 - google.auth.compute_engine._metadata - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: timed out
+2025-09-23 17:25:10,238 - google.auth._default - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-09-23 17:25:10,238 - root - ERROR - Gemini processing error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-09-23 17:25:10,238 - root - ERROR - Query: What are the federal provinces in Nepal?...
+2025-09-23 17:25:10,239 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 17:25:10,239 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 17:25:10,239 - app - INFO - Query processed in 12.04 seconds
+2025-09-23 17:26:33,096 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:26:33,097 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:26:33,097 - app - INFO - Returning cached result

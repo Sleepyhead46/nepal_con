@@ -1,35 +1,1411 @@
-2025-09-19 17:22:56,317 - app - INFO - Initializing embedding model...
-2025-09-19 17:22:56,319 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
-2025-09-19 17:22:56,326 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
-2025-09-19 17:22:57,453 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
-2025-09-19 17:22:57,507 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
-2025-09-19 17:22:57,888 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
-2025-09-19 17:22:57,938 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
-2025-09-19 17:22:58,757 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
-2025-09-19 17:22:58,809 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
-2025-09-19 17:22:59,183 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
-2025-09-19 17:22:59,263 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
-2025-09-19 17:22:59,688 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
-2025-09-19 17:22:59,830 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
-2025-09-19 17:23:00,210 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
-2025-09-19 17:23:00,260 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
-2025-09-19 17:23:00,587 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
-2025-09-19 17:23:00,899 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
-2025-09-19 17:23:00,950 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
-2025-09-19 17:23:01,488 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
-2025-09-19 17:23:01,537 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
-2025-09-19 17:23:01,911 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
-2025-09-19 17:23:02,371 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
-2025-09-19 17:23:02,423 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
-2025-09-19 17:23:02,782 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6861
-2025-09-19 17:23:02,951 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
-2025-09-19 17:23:02,951 - app - INFO - Initializing vector store...
-2025-09-19 17:23:03,970 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
-2025-09-19 17:23:08,029 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
-2025-09-19 17:23:08,032 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
-2025-09-19 17:23:08,033 - root - INFO - Connected to Qdrant at localhost:6333
-2025-09-19 17:23:08,033 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
-2025-09-19 17:23:12,096 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
-2025-09-19 17:23:12,096 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
-2025-09-19 17:23:12,096 - app - ERROR - Error initializing components: [WinError 10061] No connection could be made because the target machine actively refused it
-2025-09-19 17:23:12,097 - root - ERROR - Failed to start RAG system: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:18:55,666 - app - INFO - Initializing embedding model...
+2025-09-23 17:18:55,669 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:18:55,671 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:18:56,520 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:18:56,579 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:18:56,902 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:18:56,958 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:18:57,296 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:18:57,352 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:18:57,696 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:18:57,752 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:18:58,078 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:18:58,137 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:18:58,427 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:18:58,483 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:18:58,806 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:18:59,116 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:18:59,178 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:18:59,651 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:18:59,712 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:19:00,085 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:19:00,496 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:19:00,555 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:19:00,926 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:19:00,968 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:19:00,969 - app - INFO - Initializing vector store...
+2025-09-23 17:19:02,120 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:19:06,190 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:19:06,190 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:19:06,191 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:19:06,192 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:19:10,249 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:19:10,249 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:19:10,259 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:19:10,260 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 17:19:10,260 - app - INFO - Initializing cache manager...
+2025-09-23 17:19:14,320 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:19:14,321 - app - INFO - Initializing LLM processor...
+2025-09-23 17:19:14,321 - app - INFO - All components initialized successfully
+2025-09-23 17:19:14,322 - app - INFO - RAG System initialized successfully
+2025-09-23 17:19:14,322 - root - INFO - RAG System started successfully
+2025-09-23 17:19:40,260 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:19:40,261 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 17:19:40,319 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 17:19:43,222 - root - INFO - Gemini query processed in 2.90s, estimated tokens: 185
+2025-09-23 17:19:43,223 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 17:19:43,225 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 17:19:43,226 - app - INFO - Query processed in 2.97 seconds
+2025-09-23 17:21:44,299 - app - INFO - Initializing embedding model...
+2025-09-23 17:21:44,301 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:21:44,304 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:21:45,282 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:21:45,339 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:21:45,628 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:21:45,688 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:21:46,014 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:21:46,074 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:21:46,431 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:21:46,490 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:21:46,846 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:21:46,906 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:21:47,218 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:21:47,275 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:21:47,637 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:21:47,972 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:21:48,028 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:21:48,509 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:21:48,574 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:21:48,957 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:21:49,345 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:21:49,401 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:21:49,722 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:21:49,770 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:21:49,771 - app - INFO - Initializing vector store...
+2025-09-23 17:21:51,078 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:21:55,122 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:21:55,123 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:21:55,123 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:21:55,124 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:21:59,184 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:21:59,185 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:21:59,198 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:21:59,199 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 17:21:59,201 - app - INFO - Initializing cache manager...
+2025-09-23 17:22:03,252 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:22:03,252 - app - INFO - Initializing LLM processor...
+2025-09-23 17:22:03,253 - app - INFO - All components initialized successfully
+2025-09-23 17:22:03,253 - app - INFO - RAG System initialized successfully
+2025-09-23 17:22:03,254 - root - INFO - RAG System started successfully
+2025-09-23 17:22:20,271 - app - INFO - Initializing embedding model...
+2025-09-23 17:22:20,273 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:22:20,277 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:22:21,077 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:22:21,142 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:22:21,510 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:22:21,561 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:22:21,889 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:22:21,944 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:22:22,268 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:22:22,323 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:22:22,672 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:22:22,726 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:22:23,049 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:22:23,107 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:22:23,477 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:22:23,809 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:22:23,866 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:22:24,328 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:22:24,382 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:22:24,710 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:22:25,059 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:22:25,110 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:22:25,431 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:22:25,526 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:22:25,527 - app - INFO - Initializing vector store...
+2025-09-23 17:22:26,980 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:22:31,068 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:22:31,069 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:22:31,069 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:22:31,070 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:22:35,098 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:22:35,099 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:22:35,109 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:22:35,109 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 17:22:35,110 - app - INFO - Initializing cache manager...
+2025-09-23 17:22:39,162 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:22:39,162 - app - INFO - Initializing LLM processor...
+2025-09-23 17:22:39,162 - app - INFO - All components initialized successfully
+2025-09-23 17:22:39,163 - app - INFO - RAG System initialized successfully
+2025-09-23 17:22:39,163 - root - INFO - RAG System started successfully
+2025-09-23 17:23:22,006 - app - INFO - Initializing embedding model...
+2025-09-23 17:23:22,042 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:23:22,094 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:32:28,872 - src.app - INFO - Initializing embedding model...
+2025-09-23 17:32:28,874 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:32:28,876 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:32:29,769 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:32:29,819 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:32:30,170 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:32:30,219 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:32:30,577 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:32:30,631 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:32:30,966 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:32:31,018 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:32:31,394 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:32:31,444 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:32:31,720 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:32:31,769 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:32:32,093 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:32:32,417 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:32:32,464 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:32:32,948 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:32:32,997 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:32:33,328 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:32:33,769 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:32:33,815 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:32:34,098 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:32:34,310 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:32:34,310 - src.app - INFO - Initializing vector store...
+2025-09-23 17:32:35,636 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:32:39,704 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:32:39,707 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:32:39,707 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:32:39,708 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:32:43,751 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:32:43,752 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:32:43,763 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:32:43,765 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 17:32:43,765 - src.app - INFO - Initializing cache manager...
+2025-09-23 17:32:47,794 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:32:47,795 - src.app - INFO - Initializing LLM processor...
+2025-09-23 17:32:47,796 - src.app - INFO - All components initialized successfully
+2025-09-23 17:32:47,796 - src.app - INFO - RAG System initialized successfully
+2025-09-23 17:32:47,796 - root - INFO - RAG System started successfully
+2025-09-23 17:33:05,045 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:05,046 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:05,115 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 17:33:07,745 - root - INFO - Gemini query processed in 2.63s, estimated tokens: 185
+2025-09-23 17:33:07,746 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:07,747 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:07,747 - src.app - INFO - Query processed in 2.70 seconds
+2025-09-23 17:33:31,963 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:31,963 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:31,964 - src.app - INFO - Returning cached result
+2025-09-23 17:33:34,945 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:34,946 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:34,946 - src.app - INFO - Returning cached result
+2025-09-23 17:33:35,539 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,541 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,542 - src.app - INFO - Returning cached result
+2025-09-23 17:33:35,686 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,687 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,687 - src.app - INFO - Returning cached result
+2025-09-23 17:33:35,911 - src.app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,912 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 17:33:35,912 - src.app - INFO - Returning cached result
+2025-09-23 17:43:44,312 - app - INFO - Initializing embedding model...
+2025-09-23 17:43:44,314 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 17:43:44,319 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 17:43:45,163 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:43:45,214 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:43:45,574 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:43:45,618 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:43:45,959 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 17:43:46,005 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 17:43:46,359 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 17:43:46,405 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 17:43:46,720 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 17:43:46,768 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 17:43:47,078 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 17:43:47,128 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 17:43:47,472 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 17:43:47,793 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 17:43:47,854 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 17:43:48,625 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 17:43:48,673 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 17:43:49,049 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 17:43:49,505 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 17:43:49,554 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 17:43:49,909 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 17:43:50,133 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 17:43:50,133 - app - INFO - Initializing vector store...
+2025-09-23 17:43:51,963 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:43:56,026 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:43:56,029 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 17:43:56,030 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 17:43:56,030 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 17:44:00,078 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 17:44:00,079 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 17:44:00,090 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 17:44:00,093 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 17:44:00,095 - app - INFO - Initializing cache manager...
+2025-09-23 17:44:04,145 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 17:44:04,145 - app - INFO - Initializing LLM processor...
+2025-09-23 17:44:04,146 - app - INFO - All components initialized successfully
+2025-09-23 17:44:04,146 - app - INFO - RAG System initialized successfully
+2025-09-23 17:44:04,147 - root - INFO - RAG System started successfully
+2025-09-23 17:44:39,453 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 17:44:39,453 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 17:44:39,481 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 17:44:47,122 - root - INFO - Gemini query processed in 7.64s, estimated tokens: 123
+2025-09-23 17:44:47,123 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 17:44:47,123 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 17:44:47,124 - app - INFO - Query processed in 7.67 seconds
+2025-09-23 18:19:12,371 - app - INFO - Initializing embedding model...
+2025-09-23 18:19:12,375 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 18:19:12,382 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 18:19:12,411 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (2): huggingface.co:443
+2025-09-23 18:19:12,432 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (3): huggingface.co:443
+2025-09-23 18:19:12,437 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (4): huggingface.co:443
+2025-09-23 18:19:12,494 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (5): huggingface.co:443
+2025-09-23 18:19:12,518 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (6): huggingface.co:443
+2025-09-23 18:19:12,540 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (7): huggingface.co:443
+2025-09-23 18:19:12,545 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (8): huggingface.co:443
+2025-09-23 18:19:12,956 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (9): huggingface.co:443
+2025-09-23 18:19:13,003 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (10): huggingface.co:443
+2025-09-23 18:19:13,199 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (11): huggingface.co:443
+2025-09-23 18:19:13,221 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (12): huggingface.co:443
+2025-09-23 18:19:13,546 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 18:19:13,547 - app - INFO - Initializing vector store...
+2025-09-23 18:19:15,578 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:47:50,684 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:47:50,692 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 19:47:50,714 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 19:47:50,746 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:47:54,809 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:47:54,812 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 19:47:54,835 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 19:47:54,846 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 19:47:54,848 - app - INFO - Initializing cache manager...
+2025-09-23 19:47:58,926 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 19:47:58,929 - app - INFO - Initializing LLM processor...
+2025-09-23 19:47:58,930 - app - INFO - All components initialized successfully
+2025-09-23 19:47:58,931 - app - INFO - RAG System initialized successfully
+2025-09-23 19:47:58,931 - root - INFO - RAG System started successfully
+2025-09-23 19:49:09,053 - app - INFO - Initializing embedding model...
+2025-09-23 19:49:09,055 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 19:49:09,058 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 19:49:09,838 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 19:49:09,893 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 19:49:10,237 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 19:49:10,580 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 19:49:11,167 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 19:49:11,224 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 19:49:11,566 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 19:49:11,633 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 19:49:11,967 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 19:49:12,020 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 19:49:12,371 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 19:49:12,422 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 19:49:12,784 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 19:49:13,102 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 19:49:13,178 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 19:49:13,740 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 19:49:13,808 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 19:49:14,183 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 19:49:14,592 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 19:49:14,911 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 19:49:15,271 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 19:49:15,483 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 19:49:15,484 - app - INFO - Initializing vector store...
+2025-09-23 19:49:16,683 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:49:20,738 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:49:20,739 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 19:49:20,740 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 19:49:20,741 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:49:24,840 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:49:24,842 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 19:49:24,854 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 19:49:24,856 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 19:49:24,857 - app - INFO - Initializing cache manager...
+2025-09-23 19:49:28,943 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 19:49:28,944 - app - INFO - Initializing LLM processor...
+2025-09-23 19:49:28,946 - app - INFO - All components initialized successfully
+2025-09-23 19:49:28,947 - app - INFO - RAG System initialized successfully
+2025-09-23 19:49:28,949 - root - INFO - RAG System started successfully
+2025-09-23 19:50:01,108 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 19:50:01,113 - root - INFO - Cache MISS for query: What are the federal provinces in Nepal?...
+2025-09-23 19:50:01,156 - root - INFO - Knowledge base query returned 0 results for: What are the federal provinces in Nepal?...
+2025-09-23 19:50:05,116 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.2s ...
+2025-09-23 19:50:18,516 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.9s ...
+2025-09-23 19:50:20,043 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 1.4s ...
+2025-09-23 19:51:00,258 - root - ERROR - Gemini processing error: Timeout of 60.0s exceeded, last exception: 503 The model is overloaded. Please try again later.
+2025-09-23 19:51:00,259 - root - ERROR - Query: What are the federal provinces in Nepal?...
+2025-09-23 19:51:00,260 - root - INFO - Generated default response for query: What are the federal provinces in Nepal?...
+2025-09-23 19:51:00,261 - root - INFO - Cached result for query: What are the federal provinces in Nepal?...
+2025-09-23 19:51:00,261 - app - INFO - Query processed in 59.15 seconds
+2025-09-23 19:52:55,079 - app - INFO - Processing query: What are the federal provinces in Nepal?...
+2025-09-23 19:52:55,080 - root - INFO - Cache HIT for query: What are the federal provinces in Nepal?...
+2025-09-23 19:52:55,081 - app - INFO - Returning cached result
+2025-09-23 19:53:22,580 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 19:53:22,580 - root - INFO - Cache MISS for query: fundamental right in nepal...
+2025-09-23 19:53:22,611 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal...
+2025-09-23 19:53:40,646 - root - INFO - Gemini query processed in 18.03s, estimated tokens: 388
+2025-09-23 19:53:40,647 - root - INFO - Generated default response for query: fundamental right in nepal...
+2025-09-23 19:53:40,648 - root - INFO - Cached result for query: fundamental right in nepal...
+2025-09-23 19:53:40,648 - app - INFO - Query processed in 18.07 seconds
+2025-09-23 19:54:14,871 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 19:54:14,872 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 19:54:14,872 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:120]
+2025-09-23 19:54:14,873 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 19:54:14,873 - python_multipart.multipart - DEBUG - Calling on_header_field with data[122:134]
+2025-09-23 19:54:14,874 - python_multipart.multipart - DEBUG - Calling on_header_value with data[136:151]
+2025-09-23 19:54:14,874 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 19:54:14,874 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 19:54:14,875 - python_multipart.multipart - DEBUG - Calling on_part_data with data[155:16384]
+2025-09-23 19:54:14,876 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:84640]
+2025-09-23 19:54:14,877 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-09-23 19:54:14,877 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2025-09-23 19:54:34,347 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 19:54:34,348 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 19:54:34,348 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:104]
+2025-09-23 19:54:34,349 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 19:54:34,349 - python_multipart.multipart - DEBUG - Calling on_header_field with data[106:118]
+2025-09-23 19:54:34,350 - python_multipart.multipart - DEBUG - Calling on_header_value with data[120:135]
+2025-09-23 19:54:34,350 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 19:54:34,351 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 19:54:34,351 - python_multipart.multipart - DEBUG - Calling on_part_data with data[139:16384]
+2025-09-23 19:54:34,352 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:131072]
+2025-09-23 19:54:34,352 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 19:54:34,353 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 19:54:34,354 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 19:54:34,355 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:39056]
+2025-09-23 19:54:34,356 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-09-23 19:54:34,356 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2025-09-23 19:54:34,358 - app - INFO - Processing document: data\documents\cv.pdf
+2025-09-23 19:54:34,769 - root - INFO - Added 3 vectors to collection 'nepal_constitution'
+2025-09-23 19:54:34,769 - app - INFO - Document processed successfully: 3 chunks created
+2025-09-23 19:59:17,512 - app - INFO - Initializing embedding model...
+2025-09-23 19:59:17,514 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 19:59:17,517 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 19:59:18,252 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 19:59:18,309 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 19:59:18,626 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 19:59:18,671 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 19:59:18,952 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 19:59:19,020 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 19:59:19,406 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 19:59:19,473 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 19:59:19,755 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 19:59:19,799 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 19:59:20,116 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 19:59:20,170 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 19:59:20,521 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 19:59:20,806 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 19:59:20,874 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 19:59:21,393 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 19:59:21,438 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 19:59:21,767 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 19:59:22,246 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 19:59:22,292 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 19:59:22,634 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 19:59:22,679 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 19:59:22,679 - app - INFO - Initializing vector store...
+2025-09-23 19:59:23,623 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:59:27,714 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:59:27,717 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 19:59:27,718 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 19:59:27,721 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 19:59:31,823 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 19:59:31,824 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 19:59:31,857 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 19:59:31,858 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 19:59:31,859 - app - INFO - Initializing cache manager...
+2025-09-23 19:59:35,922 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 19:59:35,923 - app - INFO - Initializing LLM processor...
+2025-09-23 19:59:35,924 - app - INFO - All components initialized successfully
+2025-09-23 19:59:35,925 - app - INFO - RAG System initialized successfully
+2025-09-23 19:59:35,926 - root - INFO - RAG System started successfully
+2025-09-23 20:02:10,787 - app - INFO - Initializing embedding model...
+2025-09-23 20:02:10,793 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:02:10,799 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:02:12,172 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:02:12,242 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:02:12,625 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:02:12,674 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:02:13,008 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:02:13,057 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:02:13,419 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:02:13,467 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:02:13,740 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:02:13,789 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:02:14,110 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:02:14,171 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:02:14,489 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:02:14,764 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:02:14,828 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:02:15,653 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:02:15,747 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:02:16,165 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:02:16,606 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:02:16,656 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:02:17,003 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:02:17,376 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:02:17,376 - app - INFO - Initializing vector store...
+2025-09-23 20:02:19,763 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:02:23,844 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:02:23,845 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:02:23,845 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:02:23,846 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:02:27,911 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:02:27,913 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:02:27,947 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:02:27,950 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:02:27,951 - app - INFO - Initializing cache manager...
+2025-09-23 20:02:32,045 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:02:32,046 - app - INFO - Initializing LLM processor...
+2025-09-23 20:02:32,048 - app - INFO - All components initialized successfully
+2025-09-23 20:02:32,049 - app - INFO - RAG System initialized successfully
+2025-09-23 20:02:32,051 - root - INFO - RAG System started successfully
+2025-09-23 20:02:32,087 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:02:32,088 - root - INFO - Cache MISS for query: fundamental right in nepal...
+2025-09-23 20:02:32,120 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal...
+2025-09-23 20:02:37,813 - root - INFO - Gemini query processed in 5.69s, estimated tokens: 381
+2025-09-23 20:02:37,815 - root - INFO - Generated default response for query: fundamental right in nepal...
+2025-09-23 20:02:37,816 - root - INFO - Cached result for query: fundamental right in nepal...
+2025-09-23 20:02:37,817 - app - INFO - Query processed in 5.73 seconds
+2025-09-23 20:02:42,438 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:02:42,439 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:02:42,440 - app - INFO - Returning cached result
+2025-09-23 20:02:46,126 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:02:46,128 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:02:46,129 - app - INFO - Returning cached result
+2025-09-23 20:03:00,044 - app - INFO - Processing query: fundamental right that are nepal...
+2025-09-23 20:03:00,046 - root - INFO - Cache MISS for query: fundamental right that are nepal...
+2025-09-23 20:03:00,094 - root - INFO - Knowledge base query returned 0 results for: fundamental right that are nepal...
+2025-09-23 20:03:04,224 - root - INFO - Gemini query processed in 4.13s, estimated tokens: 340
+2025-09-23 20:03:04,225 - root - INFO - Generated default response for query: fundamental right that are nepal...
+2025-09-23 20:03:04,226 - root - INFO - Cached result for query: fundamental right that are nepal...
+2025-09-23 20:03:04,227 - app - INFO - Query processed in 4.18 seconds
+2025-09-23 20:03:11,689 - app - INFO - Processing query: fundamental right that are in nepal...
+2025-09-23 20:03:11,690 - root - INFO - Cache MISS for query: fundamental right that are in nepal...
+2025-09-23 20:03:11,757 - root - INFO - Knowledge base query returned 0 results for: fundamental right that are in nepal...
+2025-09-23 20:03:17,503 - root - INFO - Gemini query processed in 5.74s, estimated tokens: 475
+2025-09-23 20:03:17,504 - root - INFO - Generated default response for query: fundamental right that are in nepal...
+2025-09-23 20:03:17,505 - root - INFO - Cached result for query: fundamental right that are in nepal...
+2025-09-23 20:03:17,505 - app - INFO - Query processed in 5.82 seconds
+2025-09-23 20:03:33,059 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:33,061 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:33,062 - app - INFO - Returning cached result
+2025-09-23 20:03:37,785 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:37,785 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:37,786 - app - INFO - Returning cached result
+2025-09-23 20:03:38,547 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:38,549 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:38,550 - app - INFO - Returning cached result
+2025-09-23 20:03:39,109 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,110 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,111 - app - INFO - Returning cached result
+2025-09-23 20:03:39,247 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,248 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,249 - app - INFO - Returning cached result
+2025-09-23 20:03:39,400 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,401 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,402 - app - INFO - Returning cached result
+2025-09-23 20:03:39,547 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,548 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,549 - app - INFO - Returning cached result
+2025-09-23 20:03:39,693 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,694 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,695 - app - INFO - Returning cached result
+2025-09-23 20:03:39,856 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:39,858 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:39,859 - app - INFO - Returning cached result
+2025-09-23 20:03:40,062 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:40,063 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:40,063 - app - INFO - Returning cached result
+2025-09-23 20:03:40,846 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:40,847 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:40,848 - app - INFO - Returning cached result
+2025-09-23 20:03:51,846 - app - INFO - Processing query: fundamental right in nepal...
+2025-09-23 20:03:51,847 - root - INFO - Cache HIT for query: fundamental right in nepal...
+2025-09-23 20:03:51,848 - app - INFO - Returning cached result
+2025-09-23 20:05:03,305 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 20:05:03,306 - root - INFO - Cache MISS for query: fundamental right in nepal
+...
+2025-09-23 20:05:03,349 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal
+...
+2025-09-23 20:05:08,520 - root - INFO - Gemini query processed in 5.17s, estimated tokens: 391
+2025-09-23 20:05:08,522 - root - INFO - Generated default response for query: fundamental right in nepal
+...
+2025-09-23 20:05:08,523 - root - INFO - Cached result for query: fundamental right in nepal
+...
+2025-09-23 20:05:08,524 - app - INFO - Query processed in 5.22 seconds
+2025-09-23 20:05:37,114 - app - INFO - Processing query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:37,115 - root - INFO - Cache MISS for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:37,152 - root - INFO - Knowledge base query returned 0 results for: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:41,989 - root - INFO - Gemini query processed in 4.84s, estimated tokens: 407
+2025-09-23 20:05:41,991 - root - INFO - Generated default response for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:41,992 - root - INFO - Cached result for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:41,993 - app - INFO - Query processed in 4.88 seconds
+2025-09-23 20:05:50,384 - app - INFO - Processing query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:50,385 - root - INFO - Cache HIT for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:05:50,386 - app - INFO - Returning cached result
+2025-09-23 20:06:04,365 - app - INFO - Processing query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:06:04,367 - root - INFO - Cache HIT for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:06:04,368 - app - INFO - Returning cached result
+2025-09-23 20:06:07,605 - app - INFO - Processing query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:06:07,606 - root - INFO - Cache HIT for query: in nepal what are the fundamental right 
+
+...
+2025-09-23 20:06:07,608 - app - INFO - Returning cached result
+2025-09-23 20:06:25,886 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 20:06:25,886 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 20:06:25,887 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:111]
+2025-09-23 20:06:25,887 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:06:25,887 - python_multipart.multipart - DEBUG - Calling on_header_field with data[113:125]
+2025-09-23 20:06:25,887 - python_multipart.multipart - DEBUG - Calling on_header_value with data[127:142]
+2025-09-23 20:06:25,888 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:06:25,888 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 20:06:25,889 - python_multipart.multipart - DEBUG - Calling on_part_data with data[146:16384]
+2025-09-23 20:06:25,890 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:110391]
+2025-09-23 20:06:25,891 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-09-23 20:06:25,891 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2025-09-23 20:06:25,895 - app - INFO - Processing document: data\documents\alwis2018.pdf
+2025-09-23 20:06:29,357 - root - INFO - Added 40 vectors to collection 'nepal_constitution'
+2025-09-23 20:06:29,358 - app - INFO - Document processed successfully: 40 chunks created
+2025-09-23 20:09:44,746 - app - INFO - Initializing embedding model...
+2025-09-23 20:09:44,769 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:09:44,773 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:09:45,725 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:09:45,784 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:09:46,177 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:09:46,226 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:09:46,555 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:09:46,617 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:09:46,898 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:09:46,952 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:09:47,390 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:09:47,439 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:09:47,765 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:09:47,845 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:09:48,181 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:09:48,595 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:09:48,652 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:09:49,246 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:09:49,301 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:09:49,624 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:09:50,061 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:09:50,137 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:09:50,783 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:09:50,964 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:09:50,965 - app - INFO - Initializing vector store...
+2025-09-23 20:09:51,979 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:09:56,091 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:09:56,092 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:09:56,093 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:09:56,093 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:10:00,163 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:10:00,193 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:10:00,204 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:10:00,205 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:10:00,206 - app - INFO - Initializing cache manager...
+2025-09-23 20:10:04,289 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:10:04,290 - app - INFO - Initializing LLM processor...
+2025-09-23 20:10:04,290 - app - INFO - All components initialized successfully
+2025-09-23 20:10:04,290 - app - INFO - RAG System initialized successfully
+2025-09-23 20:10:04,291 - root - INFO - RAG System started successfully
+2025-09-23 20:10:19,120 - app - INFO - Initializing embedding model...
+2025-09-23 20:10:19,121 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:10:19,123 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:10:19,866 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:10:19,917 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:10:20,186 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:10:20,235 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:10:20,649 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:10:20,705 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:10:21,098 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:10:21,197 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:10:21,551 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:10:21,640 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:10:22,565 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:10:22,626 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:10:22,942 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:10:23,263 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:10:23,316 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:10:23,790 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:10:23,836 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:10:24,242 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:10:24,646 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:10:24,712 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:10:25,120 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:10:25,186 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:10:25,186 - app - INFO - Initializing vector store...
+2025-09-23 20:10:27,227 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:10:31,295 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:10:31,296 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:10:31,296 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:10:31,298 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:10:35,369 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:10:35,371 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:10:35,402 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:10:35,404 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:10:35,405 - app - INFO - Initializing cache manager...
+2025-09-23 20:10:39,508 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:10:39,509 - app - INFO - Initializing LLM processor...
+2025-09-23 20:10:39,511 - app - INFO - All components initialized successfully
+2025-09-23 20:10:39,512 - app - INFO - RAG System initialized successfully
+2025-09-23 20:10:39,514 - root - INFO - RAG System started successfully
+2025-09-23 20:12:31,746 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 20:12:31,747 - root - INFO - Cache MISS for query: fundamental right in nepal
+...
+2025-09-23 20:12:31,776 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal
+...
+2025-09-23 20:12:43,919 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.3s ...
+2025-09-23 20:12:46,554 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.2s ...
+2025-09-23 20:12:47,498 - google.api_core.retry - DEBUG - Retrying due to 503 The service is currently unavailable., sleeping 1.2s ...
+2025-09-23 20:12:50,279 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 1.7s ...
+2025-09-23 20:12:52,577 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 1.7s ...
+2025-09-23 20:12:55,002 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 1.0s ...
+2025-09-23 20:12:56,947 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 2.9s ...
+2025-09-23 20:13:11,738 - root - INFO - Gemini query processed in 39.96s, estimated tokens: 407
+2025-09-23 20:13:11,739 - root - INFO - Generated default response for query: fundamental right in nepal
+...
+2025-09-23 20:13:11,741 - root - INFO - Cached result for query: fundamental right in nepal
+...
+2025-09-23 20:13:11,741 - app - INFO - Query processed in 39.99 seconds
+2025-09-23 20:13:53,574 - app - INFO - Processing query: provience in nepal
+...
+2025-09-23 20:13:53,577 - root - INFO - Cache MISS for query: provience in nepal
+...
+2025-09-23 20:13:53,654 - root - INFO - Knowledge base query returned 0 results for: provience in nepal
+...
+2025-09-23 20:13:54,283 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.9s ...
+2025-09-23 20:13:55,945 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.4s ...
+2025-09-23 20:13:57,181 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.3s ...
+2025-09-23 20:13:58,361 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.6s ...
+2025-09-23 20:14:03,295 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.5s ...
+2025-09-23 20:14:16,343 - root - INFO - Gemini query processed in 22.69s, estimated tokens: 294
+2025-09-23 20:14:16,344 - root - INFO - Generated default response for query: provience in nepal
+...
+2025-09-23 20:14:16,346 - root - INFO - Cached result for query: provience in nepal
+...
+2025-09-23 20:14:16,347 - app - INFO - Query processed in 22.77 seconds
+2025-09-23 20:15:17,207 - app - INFO - Initializing embedding model...
+2025-09-23 20:15:17,209 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:15:17,211 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:15:17,966 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:15:18,022 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:15:18,336 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:15:18,388 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:15:18,662 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:15:18,741 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:15:19,144 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:15:19,191 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:15:19,512 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:15:19,597 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:15:19,914 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:15:19,977 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:15:20,375 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:15:20,698 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:15:20,783 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:15:21,412 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:15:21,461 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:15:21,811 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:15:22,379 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:15:22,463 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:15:22,842 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:15:22,988 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:15:22,989 - app - INFO - Initializing vector store...
+2025-09-23 20:15:24,975 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:15:29,034 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:15:29,037 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:15:29,038 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:15:29,040 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:15:33,118 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:15:33,119 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:15:33,137 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:15:33,138 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:15:33,139 - app - INFO - Initializing cache manager...
+2025-09-23 20:15:37,229 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:15:37,231 - app - INFO - Initializing LLM processor...
+2025-09-23 20:15:37,233 - app - INFO - All components initialized successfully
+2025-09-23 20:15:37,234 - app - INFO - RAG System initialized successfully
+2025-09-23 20:15:37,236 - root - INFO - RAG System started successfully
+2025-09-23 20:16:03,065 - app - INFO - Initializing embedding model...
+2025-09-23 20:16:03,066 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:16:03,069 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:16:03,792 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:16:03,841 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:16:04,189 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:16:04,237 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:16:04,614 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:16:04,663 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:16:05,022 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:16:05,067 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:16:05,373 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:16:05,442 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:16:05,798 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:16:05,886 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:16:06,250 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:16:06,532 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:16:06,585 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:16:07,088 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:16:07,139 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:16:07,480 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:16:07,912 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:16:07,965 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:16:08,339 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:16:08,464 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:16:08,464 - app - INFO - Initializing vector store...
+2025-09-23 20:16:09,471 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:16:13,547 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:16:13,548 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:16:13,550 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:16:13,552 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:16:17,647 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:16:17,649 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:16:17,681 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:16:17,683 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:16:17,684 - app - INFO - Initializing cache manager...
+2025-09-23 20:16:21,746 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:16:21,747 - app - INFO - Initializing LLM processor...
+2025-09-23 20:16:21,748 - app - INFO - All components initialized successfully
+2025-09-23 20:16:21,749 - app - INFO - RAG System initialized successfully
+2025-09-23 20:16:21,751 - root - INFO - RAG System started successfully
+2025-09-23 20:16:35,733 - app - INFO - Initializing embedding model...
+2025-09-23 20:16:35,735 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:16:35,737 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:16:36,498 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:16:36,583 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:16:36,899 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:16:36,973 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:16:37,280 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:16:37,324 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:16:37,643 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:16:37,696 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:16:38,019 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:16:38,070 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:16:38,618 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:16:38,721 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:16:39,075 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:16:39,450 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:16:39,498 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:16:39,974 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:16:40,029 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:16:40,388 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:16:40,857 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:16:40,910 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:16:41,259 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:16:41,326 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:16:41,327 - app - INFO - Initializing vector store...
+2025-09-23 20:16:42,085 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:16:46,158 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:16:46,159 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:16:46,161 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5 socket_options=None
+2025-09-23 20:16:50,241 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:16:50,761 - root - INFO - Created collection 'nepal_constitution' with dimension 384
+2025-09-23 20:16:50,761 - app - INFO - Initializing cache manager...
+2025-09-23 20:16:54,861 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:16:54,862 - app - INFO - Initializing LLM processor...
+2025-09-23 20:16:54,864 - app - INFO - All components initialized successfully
+2025-09-23 20:16:54,865 - app - INFO - RAG System initialized successfully
+2025-09-23 20:16:54,866 - root - INFO - RAG System started successfully
+2025-09-23 20:17:02,069 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 20:17:02,071 - root - INFO - Cache MISS for query: fundamental right in nepal
+...
+2025-09-23 20:17:02,140 - root - INFO - Knowledge base query returned 0 results for: fundamental right in nepal
+...
+2025-09-23 20:17:08,120 - root - INFO - Gemini query processed in 5.98s, estimated tokens: 378
+2025-09-23 20:17:08,121 - root - INFO - Generated default response for query: fundamental right in nepal
+...
+2025-09-23 20:17:08,121 - root - INFO - Cached result for query: fundamental right in nepal
+...
+2025-09-23 20:17:08,122 - app - INFO - Query processed in 6.05 seconds
+2025-09-23 20:17:15,838 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 20:17:15,839 - root - INFO - Cache HIT for query: fundamental right in nepal
+...
+2025-09-23 20:17:15,841 - app - INFO - Returning cached result
+2025-09-23 20:18:29,394 - app - INFO - Initializing embedding model...
+2025-09-23 20:18:29,397 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:18:29,401 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:18:30,082 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:18:30,138 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:18:30,450 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:18:30,495 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:18:30,858 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:18:30,909 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:18:31,254 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:18:31,304 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:18:31,660 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:18:31,705 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:18:32,070 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:18:32,118 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:18:32,454 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:18:32,729 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:18:32,783 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:18:33,217 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:18:33,299 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:18:33,706 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:18:34,053 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:18:34,099 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:18:34,427 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:18:34,490 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:18:34,490 - app - INFO - Initializing vector store...
+2025-09-23 20:18:35,257 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:18:39,363 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:18:39,365 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:18:39,365 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:18:39,366 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:18:43,451 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:18:43,454 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:18:43,475 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:18:43,476 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:18:43,477 - app - INFO - Initializing cache manager...
+2025-09-23 20:18:47,561 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:18:47,562 - app - INFO - Initializing LLM processor...
+2025-09-23 20:18:47,563 - app - INFO - All components initialized successfully
+2025-09-23 20:18:47,563 - app - INFO - RAG System initialized successfully
+2025-09-23 20:18:47,564 - root - INFO - RAG System started successfully
+2025-09-23 20:19:16,912 - app - INFO - Initializing embedding model...
+2025-09-23 20:19:16,914 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:19:16,916 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:19:17,611 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:19:17,671 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:19:18,043 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:19:18,088 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:19:18,474 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:19:18,520 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:19:18,871 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:19:18,914 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:19:19,224 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:19:19,265 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:19:19,583 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:19:19,638 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:19:19,920 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:19:20,276 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:19:20,326 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:19:20,932 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:19:20,982 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:19:21,315 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:19:21,760 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:19:21,812 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:19:22,139 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:19:22,258 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:19:22,259 - app - INFO - Initializing vector store...
+2025-09-23 20:19:23,065 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:19:27,149 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:19:27,150 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:19:27,151 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:19:27,153 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:19:31,279 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:19:31,281 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:19:31,295 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:19:31,295 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:19:31,296 - app - INFO - Initializing cache manager...
+2025-09-23 20:19:35,394 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:19:35,395 - app - INFO - Initializing LLM processor...
+2025-09-23 20:19:35,396 - app - INFO - All components initialized successfully
+2025-09-23 20:19:35,396 - app - INFO - RAG System initialized successfully
+2025-09-23 20:19:35,397 - root - INFO - RAG System started successfully
+2025-09-23 20:19:48,447 - app - INFO - Initializing embedding model...
+2025-09-23 20:19:48,450 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:19:48,453 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:19:49,178 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:19:49,230 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:19:49,550 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:19:49,595 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:19:49,917 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:19:49,996 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:19:50,306 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:19:50,358 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:19:50,636 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:19:50,739 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:19:51,128 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:19:51,191 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:19:51,547 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:19:51,926 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:19:51,982 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:19:52,378 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:19:52,454 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:19:52,898 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:19:53,257 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:19:53,311 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:19:53,625 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:19:53,686 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:19:53,686 - app - INFO - Initializing vector store...
+2025-09-23 20:19:54,462 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:19:58,581 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:19:58,582 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:19:58,583 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:19:58,585 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:20:02,678 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:20:02,679 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:20:02,704 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:20:02,705 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:20:02,706 - app - INFO - Initializing cache manager...
+2025-09-23 20:20:06,770 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:20:06,771 - app - INFO - Initializing LLM processor...
+2025-09-23 20:20:06,772 - app - INFO - All components initialized successfully
+2025-09-23 20:20:06,772 - app - INFO - RAG System initialized successfully
+2025-09-23 20:20:06,773 - root - INFO - RAG System started successfully
+2025-09-23 20:20:06,781 - root - DEBUG - Redis client not initialized, using local cache only
+2025-09-23 20:20:06,785 - root - DEBUG - Redis client not initialized, using local cache only
+2025-09-23 20:20:34,361 - root - DEBUG - Redis client not initialized, using local cache only
+2025-09-23 20:21:04,368 - root - DEBUG - Redis client not initialized, using local cache only
+2025-09-23 20:21:34,053 - root - DEBUG - Redis client not initialized, using local cache only
+2025-09-23 20:22:19,126 - app - INFO - Initializing embedding model...
+2025-09-23 20:22:19,128 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:22:19,131 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:22:19,823 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:22:19,915 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:22:20,263 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:22:20,333 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:22:20,682 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:22:20,775 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:22:21,099 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:22:21,148 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:22:21,464 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:22:21,514 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:22:21,861 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:22:21,912 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:22:22,270 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:22:22,597 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:22:22,692 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:22:23,187 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:22:23,228 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:22:23,539 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:22:23,910 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:22:23,963 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:22:24,321 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:22:24,432 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:22:24,432 - app - INFO - Initializing vector store...
+2025-09-23 20:22:25,297 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:22:29,361 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:22:29,363 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:22:29,364 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:22:29,366 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:22:33,423 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:22:33,424 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:22:33,442 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:22:33,443 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:22:33,444 - app - INFO - Initializing cache manager...
+2025-09-23 20:22:37,463 - root - INFO - Redis not available: Timeout connecting to server. Using efficient local cache.
+2025-09-23 20:22:37,463 - app - INFO - Initializing LLM processor...
+2025-09-23 20:22:37,464 - app - INFO - All components initialized successfully
+2025-09-23 20:22:37,464 - app - INFO - RAG System initialized successfully
+2025-09-23 20:22:37,465 - root - INFO - RAG System started successfully
+2025-09-23 20:24:07,873 - app - INFO - Initializing embedding model...
+2025-09-23 20:24:07,874 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:24:07,876 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:24:08,574 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:24:08,619 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:24:08,980 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:24:09,030 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:24:09,398 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:24:09,444 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:24:09,787 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:24:09,831 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:24:10,202 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:24:10,250 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:24:10,598 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:24:10,648 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:24:10,976 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:24:11,323 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:24:11,376 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:24:11,839 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:24:11,894 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:24:12,260 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:24:12,602 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:24:12,693 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:24:13,049 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:24:13,153 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:24:13,154 - app - INFO - Initializing vector store...
+2025-09-23 20:24:13,903 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:24:17,991 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:24:17,992 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:24:17,994 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:24:17,996 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:24:22,074 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:24:22,075 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:24:22,095 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:24:22,096 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:24:22,096 - app - INFO - Initializing cache manager...
+2025-09-23 20:24:26,156 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:24:26,157 - app - INFO - Initializing LLM processor...
+2025-09-23 20:24:26,159 - app - INFO - All components initialized successfully
+2025-09-23 20:24:26,160 - app - INFO - RAG System initialized successfully
+2025-09-23 20:24:26,161 - root - INFO - RAG System started successfully
+2025-09-23 20:26:07,568 - app - INFO - Initializing embedding model...
+2025-09-23 20:26:07,569 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:26:07,571 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:26:08,308 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:26:08,369 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:26:08,690 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:26:08,746 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:26:09,110 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:26:09,190 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:26:09,599 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:26:09,648 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:26:09,964 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:26:10,022 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:26:10,390 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:26:10,441 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:26:10,797 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:26:11,135 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:26:11,186 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:26:11,637 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:26:11,685 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:26:12,087 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:26:12,463 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:26:12,515 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:26:12,841 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:26:12,896 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:26:12,896 - app - INFO - Initializing vector store...
+2025-09-23 20:26:13,681 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:26:17,760 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:26:17,760 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:26:17,761 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:26:17,762 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:26:21,826 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:26:21,827 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:26:21,841 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:26:21,842 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:26:21,842 - app - INFO - Initializing cache manager...
+2025-09-23 20:26:25,901 - root - WARNING - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.. Using local cache only.
+2025-09-23 20:26:25,902 - app - INFO - Initializing LLM processor...
+2025-09-23 20:26:25,909 - app - INFO - All components initialized successfully
+2025-09-23 20:26:25,915 - app - INFO - RAG System initialized successfully
+2025-09-23 20:26:25,916 - root - INFO - RAG System started successfully
+2025-09-23 20:32:04,952 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 20:32:05,017 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 20:32:05,017 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:129]
+2025-09-23 20:32:05,017 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:32:05,018 - python_multipart.multipart - DEBUG - Calling on_header_field with data[131:143]
+2025-09-23 20:32:05,018 - python_multipart.multipart - DEBUG - Calling on_header_value with data[145:160]
+2025-09-23 20:32:05,018 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:32:05,019 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 20:32:05,021 - python_multipart.multipart - DEBUG - Calling on_part_data with data[164:196608]
+2025-09-23 20:32:05,023 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:245760]
+2025-09-23 20:32:05,024 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:16384]
+2025-09-23 20:32:05,025 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,025 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,026 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,026 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,027 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,027 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,028 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,029 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:49152]
+2025-09-23 20:32:05,029 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,030 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:49152]
+2025-09-23 20:32:05,031 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,032 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,033 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,034 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,035 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:81920]
+2025-09-23 20:32:05,036 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:32768]
+2025-09-23 20:32:05,193 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
+2025-09-23 20:32:05,196 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
+2025-09-23 20:32:05,198 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
+2025-09-23 20:32:05,199 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:53193]
+2025-09-23 20:32:05,199 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-09-23 20:32:05,200 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2025-09-23 20:32:05,228 - app - INFO - Processing document: data\documents\nepal_constitution_in_nepal.pdf
+2025-09-23 20:32:23,010 - root - INFO - Added 230 vectors to collection 'nepal_constitution'
+2025-09-23 20:32:23,011 - app - INFO - Document processed successfully: 230 chunks created
+2025-09-23 20:34:12,054 - app - INFO - Initializing embedding model...
+2025-09-23 20:34:12,058 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:34:12,063 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:34:13,055 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:34:13,147 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:34:13,471 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:34:13,532 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:34:13,867 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:34:13,936 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:34:14,287 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:34:14,344 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:34:14,685 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:34:14,827 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:34:15,170 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:34:15,227 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:34:15,633 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:34:16,008 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:34:16,092 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:34:16,819 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:34:16,886 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:34:17,327 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:34:17,775 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:34:17,832 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:34:18,194 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:34:18,266 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:34:18,266 - app - INFO - Initializing vector store...
+2025-09-23 20:34:20,136 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:34:24,178 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:34:24,180 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:34:24,180 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:34:24,181 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:34:28,236 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:34:28,239 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:34:28,266 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:34:28,267 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:34:28,268 - app - INFO - Initializing cache manager...
+2025-09-23 20:34:28,332 - root - INFO - Connected to Redis at localhost:6379
+2025-09-23 20:34:28,333 - app - INFO - Initializing LLM processor...
+2025-09-23 20:34:28,333 - app - INFO - All components initialized successfully
+2025-09-23 20:34:28,333 - app - INFO - RAG System initialized successfully
+2025-09-23 20:34:28,334 - root - INFO - RAG System started successfully
+2025-09-23 20:34:56,155 - root - INFO - Gemini query processed in 11.37s, estimated tokens: 409
+2025-09-23 20:34:56,217 - app - INFO - Query processed in 11.63 seconds
+2025-09-23 20:36:15,326 - app - INFO - Initializing embedding model...
+2025-09-23 20:36:15,327 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-23 20:36:15,329 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-09-23 20:36:16,064 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:36:16,118 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:36:16,436 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:36:16,484 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:36:16,809 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-09-23 20:36:16,864 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-09-23 20:36:17,185 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-09-23 20:36:17,234 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-09-23 20:36:17,565 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-09-23 20:36:17,621 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-09-23 20:36:17,926 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-09-23 20:36:17,975 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-09-23 20:36:18,288 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-09-23 20:36:18,631 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-09-23 20:36:18,682 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-09-23 20:36:19,127 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-09-23 20:36:19,179 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-09-23 20:36:19,521 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-09-23 20:36:19,914 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-09-23 20:36:19,963 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-09-23 20:36:20,305 - urllib3.connectionpool - DEBUG - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6857
+2025-09-23 20:36:20,355 - root - INFO - Loaded embedding model all-MiniLM-L6-v2 with dimension 384
+2025-09-23 20:36:20,355 - app - INFO - Initializing vector store...
+2025-09-23 20:36:21,223 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:36:25,297 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:36:25,297 - root - DEBUG - Unable to get server version: [WinError 10061] No connection could be made because the target machine actively refused it, server version defaults to None
+2025-09-23 20:36:25,297 - root - INFO - Connected to Qdrant at localhost:6333
+2025-09-23 20:36:25,298 - httpcore.connection - DEBUG - connect_tcp.started host='localhost' port=6333 local_address=None timeout=5.0 socket_options=None
+2025-09-23 20:36:29,398 - httpcore.connection - DEBUG - connect_tcp.failed exception=ConnectError(ConnectionRefusedError(10061, 'No connection could be made because the target machine actively refused it', None, 10061, None))
+2025-09-23 20:36:29,399 - root - ERROR - Error creating collection: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-09-23 20:36:29,418 - root - INFO - Switched to in-memory Qdrant client
+2025-09-23 20:36:29,419 - root - INFO - Created in-memory collection 'nepal_constitution' with dimension 384
+2025-09-23 20:36:29,420 - app - INFO - Initializing cache manager...
+2025-09-23 20:36:29,447 - root - INFO - Connected to Redis at localhost:6379
+2025-09-23 20:36:29,447 - app - INFO - Initializing LLM processor...
+2025-09-23 20:36:29,448 - app - INFO - All components initialized successfully
+2025-09-23 20:36:29,449 - app - INFO - RAG System initialized successfully
+2025-09-23 20:36:29,449 - root - INFO - RAG System started successfully
+2025-09-23 20:51:28,866 - app - INFO - Processing query: How is the federal structure organized?...
+2025-09-23 20:51:28,887 - root - INFO - Cache MISS for query: How is the federal structure organized?...
+2025-09-23 20:51:29,350 - root - INFO - Knowledge base query returned 0 results for: How is the federal structure organized?...
+2025-09-23 20:51:53,184 - root - INFO - Gemini query processed in 23.83s, estimated tokens: 425
+2025-09-23 20:51:53,187 - root - INFO - Generated semantic response for query: How is the federal structure organized?...
+2025-09-23 20:51:53,218 - root - INFO - Cached result for query: How is the federal structure organized?...
+2025-09-23 20:51:53,220 - app - INFO - Query processed in 24.32 seconds
+2025-09-23 20:56:54,389 - python_multipart.multipart - WARNING - Expected boundary character 45, got 52 at index 2
+2025-09-23 20:58:06,329 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 20:58:06,334 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 20:58:06,335 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:123]
+2025-09-23 20:58:06,337 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:58:06,338 - python_multipart.multipart - DEBUG - Calling on_header_field with data[125:137]
+2025-09-23 20:58:06,340 - python_multipart.multipart - DEBUG - Calling on_header_value with data[139:154]
+2025-09-23 20:58:06,342 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:58:06,343 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 20:58:06,359 - python_multipart.multipart - DEBUG - Calling on_part_data with data[158:98304]
+2025-09-23 20:58:06,364 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:196608]
+2025-09-23 20:58:06,368 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:98304]
+2025-09-23 20:58:06,370 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:65536]
+2025-09-23 20:58:06,373 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:65536]
+2025-09-23 20:58:06,375 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:81920]
+2025-09-23 20:58:06,377 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:5176]
+2025-09-23 20:58:06,378 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-09-23 20:58:06,380 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2025-09-23 20:58:06,483 - app - INFO - Processing document: data\documents\Constitution-of-Nepal.pdf
+2025-09-23 20:58:31,316 - root - INFO - Added 374 vectors to collection 'nepal_constitution'
+2025-09-23 20:58:31,321 - app - INFO - Document processed successfully: 374 chunks created
+2025-09-23 20:58:31,342 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-09-23 20:58:31,345 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2025-09-23 20:58:31,346 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:123]
+2025-09-23 20:58:31,346 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:58:31,347 - python_multipart.multipart - DEBUG - Calling on_header_field with data[125:137]
+2025-09-23 20:58:31,348 - python_multipart.multipart - DEBUG - Calling on_header_value with data[139:154]
+2025-09-23 20:58:31,349 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-09-23 20:58:31,349 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-09-23 20:58:31,350 - python_multipart.multipart - DEBUG - Calling on_part_data with data[158:196101]
+2025-09-23 20:58:31,351 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:507]
+2025-09-23 21:11:56,275 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 21:11:56,312 - root - INFO - Cache MISS for query: fundamental right in nepal
+...
+2025-09-23 21:11:56,508 - root - INFO - Knowledge base query returned 5 results for: fundamental right in nepal
+...
+2025-09-23 21:12:12,619 - root - INFO - Gemini query processed in 16.11s, estimated tokens: 944
+2025-09-23 21:12:12,623 - root - INFO - Generated default response for query: fundamental right in nepal
+...
+2025-09-23 21:12:12,632 - root - INFO - Cached result for query: fundamental right in nepal
+...
+2025-09-23 21:12:12,633 - app - INFO - Query processed in 16.35 seconds
+2025-09-23 21:12:48,298 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 21:12:48,323 - root - INFO - Cache HIT for query: fundamental right in nepal
+...
+2025-09-23 21:12:48,324 - app - INFO - Returning cached result
+2025-09-23 21:12:59,468 - app - INFO - Processing query: human right
+...
+2025-09-23 21:12:59,475 - root - INFO - Cache MISS for query: human right
+...
+2025-09-23 21:12:59,572 - root - INFO - Knowledge base query returned 0 results for: human right
+...
+2025-09-23 21:13:06,352 - root - INFO - Gemini query processed in 6.78s, estimated tokens: 528
+2025-09-23 21:13:06,355 - root - INFO - Generated default response for query: human right
+...
+2025-09-23 21:13:06,363 - root - INFO - Cached result for query: human right
+...
+2025-09-23 21:13:06,364 - app - INFO - Query processed in 6.89 seconds
+2025-09-23 21:13:17,804 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 21:13:17,814 - root - INFO - Cache HIT for query: fundamental right in nepal
+...
+2025-09-23 21:13:17,815 - app - INFO - Returning cached result
+2025-09-23 21:14:59,875 - app - INFO - Processing query: Identification of Significant Sentences ...
+2025-09-23 21:14:59,882 - root - INFO - Cache MISS for query: Identification of Significant Sentences ...
+2025-09-23 21:14:59,969 - root - INFO - Knowledge base query returned 0 results for: Identification of Significant Sentences ...
+2025-09-23 21:15:03,730 - root - INFO - Gemini query processed in 3.76s, estimated tokens: 95
+2025-09-23 21:15:03,733 - root - INFO - Generated default response for query: Identification of Significant Sentences ...
+2025-09-23 21:15:03,744 - root - INFO - Cached result for query: Identification of Significant Sentences ...
+2025-09-23 21:15:03,745 - app - INFO - Query processed in 3.86 seconds
+2025-09-23 21:15:32,019 - app - INFO - Processing query: Identification of Significant Sentences in enews summerization
+...
+2025-09-23 21:15:32,022 - root - INFO - Cache MISS for query: Identification of Significant Sentences in enews s...
+2025-09-23 21:15:32,061 - root - INFO - Knowledge base query returned 0 results for: Identification of Significant Sentences in enews s...
+2025-09-23 21:15:43,454 - root - INFO - Gemini query processed in 11.39s, estimated tokens: 587
+2025-09-23 21:15:43,455 - root - INFO - Generated default response for query: Identification of Significant Sentences in enews s...
+2025-09-23 21:15:43,459 - root - INFO - Cached result for query: Identification of Significant Sentences in enews s...
+2025-09-23 21:15:43,460 - app - INFO - Query processed in 11.44 seconds
+2025-09-23 21:16:16,052 - app - INFO - Processing query: fundamental right in nepal
+...
+2025-09-23 21:16:16,055 - root - INFO - Cache HIT for query: fundamental right in nepal
+...
+2025-09-23 21:16:16,056 - app - INFO - Returning cached result
+2025-09-23 21:19:09,430 - app - INFO - Processing query: How are provincial governments structured?
+...
+2025-09-23 21:19:09,436 - root - INFO - Cache MISS for query: How are provincial governments structured?
+...
+2025-09-23 21:19:09,540 - root - INFO - Knowledge base query returned 0 results for: How are provincial governments structured?
+...
+2025-09-23 21:19:15,544 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 0.8s ...
+2025-09-23 21:19:20,402 - google.api_core.retry - DEBUG - Retrying due to 503 The model is overloaded. Please try again later., sleeping 1.0s ...
+2025-09-23 21:19:27,637 - root - INFO - Gemini query processed in 18.10s, estimated tokens: 377
+2025-09-23 21:19:27,638 - root - INFO - Generated default response for query: How are provincial governments structured?
+...
+2025-09-23 21:19:27,641 - root - INFO - Cached result for query: How are provincial governments structured?
+...
+2025-09-23 21:19:27,642 - app - INFO - Query processed in 18.21 seconds
+2025-09-23 21:19:52,980 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:19:52,983 - root - INFO - Cache MISS for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:19:53,050 - root - INFO - Knowledge base query returned 5 results for: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:19:59,744 - root - INFO - Gemini query processed in 6.69s, estimated tokens: 901
+2025-09-23 21:19:59,747 - root - INFO - Generated default response for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:19:59,751 - root - INFO - Cached result for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:19:59,752 - app - INFO - Query processed in 6.77 seconds
+2025-09-23 21:20:41,379 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:20:41,388 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:20:41,390 - app - INFO - Returning cached result
+2025-09-23 21:21:05,593 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:21:05,596 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:21:05,596 - app - INFO - Returning cached result
+2025-09-23 21:21:47,421 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:21:47,426 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:21:47,426 - app - INFO - Returning cached result
+2025-09-23 21:22:25,121 - app - INFO - Processing query: What are the duties and responsibilities of citizens?
+...
+2025-09-23 21:22:25,125 - root - INFO - Cache MISS for query: What are the duties and responsibilities of citize...
+2025-09-23 21:22:25,179 - root - INFO - Knowledge base query returned 0 results for: What are the duties and responsibilities of citize...
+2025-09-23 21:22:29,867 - root - INFO - Gemini query processed in 4.69s, estimated tokens: 480
+2025-09-23 21:22:29,868 - root - INFO - Generated default response for query: What are the duties and responsibilities of citize...
+2025-09-23 21:22:29,886 - root - INFO - Cached result for query: What are the duties and responsibilities of citize...
+2025-09-23 21:22:29,888 - app - INFO - Query processed in 4.75 seconds
+2025-09-23 21:23:07,689 - app - INFO - Processing query: Distribution of sources  of revenue...
+2025-09-23 21:23:07,692 - root - INFO - Cache MISS for query: Distribution of sources  of revenue...
+2025-09-23 21:23:07,740 - root - INFO - Knowledge base query returned 0 results for: Distribution of sources  of revenue...
+2025-09-23 21:23:09,850 - root - INFO - Gemini query processed in 2.11s, estimated tokens: 159
+2025-09-23 21:23:09,851 - root - INFO - Generated default response for query: Distribution of sources  of revenue...
+2025-09-23 21:23:09,855 - root - INFO - Cached result for query: Distribution of sources  of revenue...
+2025-09-23 21:23:09,856 - app - INFO - Query processed in 2.16 seconds
+2025-09-23 21:23:21,972 - app - INFO - Processing query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:21,976 - root - INFO - Cache MISS for query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:22,033 - root - INFO - Knowledge base query returned 5 results for: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:26,272 - root - INFO - Gemini query processed in 4.24s, estimated tokens: 1120
+2025-09-23 21:23:26,279 - root - INFO - Generated default response for query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:26,285 - root - INFO - Cached result for query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:26,286 - app - INFO - Query processed in 4.31 seconds
+2025-09-23 21:23:43,648 - app - INFO - Processing query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:43,655 - root - INFO - Cache HIT for query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:43,656 - app - INFO - Returning cached result
+2025-09-23 21:23:51,995 - app - INFO - Processing query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:52,005 - root - INFO - Cache HIT for query: Distribution of sources  of revenue in nepal
+...
+2025-09-23 21:23:52,007 - app - INFO - Returning cached result
+2025-09-23 21:24:04,748 - app - INFO - Processing query: What are the constitutional provisions for human rights?
+...
+2025-09-23 21:24:04,754 - root - INFO - Cache MISS for query: What are the constitutional provisions for human r...
+2025-09-23 21:24:04,842 - root - INFO - Knowledge base query returned 5 results for: What are the constitutional provisions for human r...
+2025-09-23 21:24:12,286 - root - INFO - Gemini query processed in 7.44s, estimated tokens: 993
+2025-09-23 21:24:12,288 - root - INFO - Generated default response for query: What are the constitutional provisions for human r...
+2025-09-23 21:24:12,292 - root - INFO - Cached result for query: What are the constitutional provisions for human r...
+2025-09-23 21:24:12,293 - app - INFO - Query processed in 7.54 seconds
+2025-09-23 21:30:11,949 - app - INFO - Processing query: What is the role of the Supreme Court?
+...
+2025-09-23 21:30:11,953 - root - INFO - Cache MISS for query: What is the role of the Supreme Court?
+...
+2025-09-23 21:30:12,047 - root - INFO - Knowledge base query returned 5 results for: What is the role of the Supreme Court?
+...
+2025-09-23 21:30:17,233 - root - INFO - Gemini query processed in 5.18s, estimated tokens: 1095
+2025-09-23 21:30:17,236 - root - INFO - Generated default response for query: What is the role of the Supreme Court?
+...
+2025-09-23 21:30:17,239 - root - INFO - Cached result for query: What is the role of the Supreme Court?
+...
+2025-09-23 21:30:17,240 - app - INFO - Query processed in 5.29 seconds
+2025-09-23 21:33:03,941 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:33:03,949 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:33:03,951 - app - INFO - Returning cached result
+2025-09-23 21:33:05,544 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:33:05,554 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:33:05,556 - app - INFO - Returning cached result
+2025-09-23 21:34:33,445 - app - INFO - Processing query: What are the fundamental rights guaranteed by Nepal's Constitution?
+...
+2025-09-23 21:34:33,450 - root - INFO - Cache HIT for query: What are the fundamental rights guaranteed by Nepa...
+2025-09-23 21:34:33,451 - app - INFO - Returning cached result
+2025-09-23 21:39:42,937 - google.api_core.retry - DEBUG - Retrying due to 503 IOCP/Socket: Connection timed out (A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+ -- 10060), sleeping 0.6s ...
+2025-09-23 21:39:51,078 - root - INFO - Gemini query processed in 27.49s, estimated tokens: 267
+2025-09-23 21:39:51,173 - app - INFO - Query processed in 28.07 seconds
+2025-09-24 09:52:29,509 - app - INFO - Processing query: How does the Constitution address gender equality?
+...
+2025-09-24 09:52:29,520 - root - INFO - Cache MISS for query: How does the Constitution address gender equality?...
+2025-09-24 09:52:29,763 - root - INFO - Knowledge base query returned 1 results for: How does the Constitution address gender equality?...
+2025-09-24 09:52:32,561 - root - INFO - Gemini query processed in 2.80s, estimated tokens: 415
+2025-09-24 09:52:32,564 - root - INFO - Generated default response for query: How does the Constitution address gender equality?...
+2025-09-24 09:52:32,576 - root - INFO - Cached result for query: How does the Constitution address gender equality?...
+2025-09-24 09:52:32,577 - app - INFO - Query processed in 3.06 seconds

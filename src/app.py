@@ -445,6 +445,41 @@ async def upload_document(file: UploadFile = File(...)):
         logging.error(f"Error in upload endpoint: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
+@app.get("/documents")
+async def list_documents():
+    """List all uploaded documents"""
+    if not rag_system:
+        raise HTTPException(status_code=503, detail="System not initialized")
+    
+    try:
+        documents_dir = Path(settings.documents_path)
+        documents = []
+        
+        if documents_dir.exists():
+            for file_path in documents_dir.glob("*"):
+                if file_path.is_file() and file_path.suffix.lower() in settings.supported_file_types:
+                    stat = file_path.stat()
+                    documents.append({
+                        "filename": file_path.name,
+                        "size": stat.st_size,
+                        "size_mb": round(stat.st_size / (1024 * 1024), 2),
+                        "uploaded_at": datetime.fromtimestamp(stat.st_mtime).isoformat(),
+                        "file_type": file_path.suffix.lower()
+                    })
+        
+        # Sort by upload time (newest first)
+        documents.sort(key=lambda x: x["uploaded_at"], reverse=True)
+        
+        return {
+            "documents": documents,
+            "total_count": len(documents),
+            "total_size_mb": round(sum(doc["size"] for doc in documents) / (1024 * 1024), 2)
+        }
+        
+    except Exception as e:
+        logging.error(f"Error listing documents: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
+
 @app.get("/stats")
 async def get_system_stats():
     """Get system statistics"""
